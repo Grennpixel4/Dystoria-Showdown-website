@@ -265,6 +265,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	raichumegay: {
 		tier: "Illegal",
+		natDexTier: "Uber",
 	},
 	sandshrew: {
 		tier: "LC",
@@ -927,6 +928,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	starmiemega: {
 		tier: "Illegal",
+		natDexTier: "Uber",
 	},
 	mimejr: {
 		isNonstandard: "Past",
@@ -2313,6 +2315,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	absolmegaz: {
 		tier: "Illegal",
+		natDexTier: "Uber",
 	},
 	snorunt: {
 		tier: "LC",
@@ -2544,6 +2547,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	staraptormega: {
 		tier: "Illegal",
+		natDexTier: "Uber",
 	},
 	bidoof: {
 		isNonstandard: "Past",
@@ -2735,6 +2739,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	garchompmegaz: {
 		tier: "Illegal",
+		natDexTier: "Uber",
 	},
 	riolu: {
 		tier: "LC",
@@ -2751,6 +2756,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	lucariomegaz: {
 		tier: "Illegal",
+		natDexTier: "Uber",
 	},
 	hippopotas: {
 		tier: "LC",
@@ -3988,6 +3994,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	barbaraclemega: {
 		tier: "Illegal",
+		natDexTier: "Uber",
 	},
 	skrelp: {
 		tier: "LC",

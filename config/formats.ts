@@ -10,25 +10,20 @@
 	banlist: [
 		'ND Uber', 'ND AG', 'Arena Trap', 'Moody', 'Power Construct', 'Shadow Tag', 'King\'s Rock',
 		'Quick Claw', 'Razor Fang', 'Assist', 'Baton Pass', 'Last Respects', 'Shed Tail', 'Hitmonchan-Dystorian', 'Skelaymore',
+		'Raichunite Y', 'Starminite', 'Absolite Z', 'Staraptite', 'Garchompite Z', 'Lucarionite Z', 'Barbaracite',
 	],
 	unbanlist: [
 		// Pokemon Legends: Z-A Megas that are legal in Dystoria, with their Mega Stones.
 		// Add or remove a pair to change which of them are legal (the forme and its stone go together).
 		// Deliberately left out: Heatran, Darkrai, Magearna, Zeraora, Tatsugiri, Zygarde.
 		'Raichu-Mega-X', 'Raichunite X',
-		'Raichu-Mega-Y', 'Raichunite Y',
 		'Clefable-Mega', 'Clefablite',
 		'Victreebel-Mega', 'Victreebelite',
-		'Starmie-Mega', 'Starminite',
 		'Dragonite-Mega', 'Dragoninite',
 		'Meganium-Mega', 'Meganiumite',
 		'Feraligatr-Mega', 'Feraligite',
 		'Skarmory-Mega', 'Skarmorite',
 		'Chimecho-Mega', 'Chimechite',
-		'Absol-Mega-Z', 'Absolite Z',
-		'Staraptor-Mega', 'Staraptite',
-		'Garchomp-Mega-Z', 'Garchompite Z',
-		'Lucario-Mega-Z', 'Lucarionite Z',
 		'Dusknoir-Mega', 'Dusknoite',
 		'Froslass-Mega', 'Froslassite',
 		'Emboar-Mega', 'Emboarite',
@@ -47,7 +42,6 @@
 		'Meowstic-M-Mega', 'Meowsticite',
 		'Meowstic-F-Mega',
 		'Malamar-Mega', 'Malamarite',
-		'Barbaracle-Mega', 'Barbaracite',
 		'Dragalge-Mega', 'Dragalgite',
 		'Hawlucha-Mega', 'Hawluchanite',
 		'Crabominable-Mega', 'Crabominite',
