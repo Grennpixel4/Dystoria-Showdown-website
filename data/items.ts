@@ -8218,5 +8218,13 @@ onStart(pokemon) {
 		},
 		num: -1001,
 		gen: 9,
+	},
+		hauntedrock: {
+		name: "Haunted Rock",
+		fling: {
+			basePower: 60,
+		},
+		num: -1002,
+		gen: 9,
 	}
 };
