@@ -660,23 +660,34 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		type: "Dark",
 		contestType: "Clever",
 	},
-	astonish: {
-		num: 310,
-		accuracy: 100,
-		basePower: 30,
-		category: "Physical",
-		name: "Astonish",
-		pp: 15,
-		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
-		secondary: {
-			chance: 30,
-			volatileStatus: 'flinch',
-		},
-		target: "normal",
-		type: "Ghost",
-		contestType: "Cute",
-	},
+ astonish: {
+    num: 310,
+    accuracy: 100,
+    basePower: 30,
+    category: "Physical",
+    name: "Astonish",
+    pp: 15,
+    priority: 0,
+    flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
+    secondary: {
+      chance: 30,
+      volatileStatus: "flinch"
+    },
+    onModifyPriority(priority, source, target, move) {
+      if (source.effectiveWeather() === 'eeriefog') {
+        return priority + 3;
+      }
+    },
+    onTry(source) {
+      if (source.activeMoveActions > 1 && ["eeriefog"].includes(source.effectiveWeather())) {
+        this.hint("Astonish only works on your first turn out in Eerie Fog.");
+        return false;
+      }
+    },
+    target: "normal",
+    type: "Ghost",
+    contestType: "Cute"
+  },
 	astralbarrage: {
 		num: 825,
 		accuracy: 100,
@@ -13008,32 +13019,32 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		zMove: { boost: { atk: 1 } },
 		contestType: "Clever",
 	},
-	ominouswind: {
-		num: 466,
-		accuracy: 100,
-		basePower: 60,
-		category: "Special",
-		isNonstandard: "Past",
-		name: "Ominous Wind",
-		pp: 5,
-		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1 },
-		secondary: {
-			chance: 10,
-			self: {
-				boosts: {
-					atk: 1,
-					def: 1,
-					spa: 1,
-					spd: 1,
-					spe: 1,
-				},
-			},
-		},
-		target: "normal",
-		type: "Ghost",
-		contestType: "Beautiful",
-	},
+  ominouswind: {
+    num: 466,
+    accuracy: 100,
+    basePower: 60,
+    category: "Special",
+    isNonstandard: "Past",
+    name: "Ominous Wind",
+    pp: 5,
+    priority: 0,
+    flags: { protect: 1, mirror: 1, metronome: 1 },
+    secondary: {
+      chance: 10,
+      self: {
+        boosts: {
+          atk: 1,
+          def: 1,
+          spa: 1,
+          spd: 1,
+          spe: 1
+        }
+      }
+    },
+    target: "normal",
+    type: "Ghost",
+    contestType: "Beautiful"
+  },
 	orderup: {
 		num: 856,
 		accuracy: 100,
@@ -13301,35 +13312,41 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		type: "Grass",
 		contestType: "Beautiful",
 	},
-	phantomforce: {
-		num: 566,
-		accuracy: 100,
-		basePower: 90,
-		category: "Physical",
-		name: "Phantom Force",
-		pp: 10,
-		priority: 0,
-		flags: { contact: 1, charge: 1, mirror: 1, metronome: 1, nosleeptalk: 1, noassist: 1, failinstruct: 1 },
-		breaksProtect: true,
-		onTryMove(attacker, defender, move) {
-			if (attacker.removeVolatile(move.id)) {
-				return;
-			}
-			this.add('-prepare', attacker, move.name);
-			if (!this.runEvent('ChargeMove', attacker, defender, move)) {
-				return;
-			}
-			attacker.addVolatile('twoturnmove', defender);
-			return null;
-		},
-		condition: {
-			duration: 2,
-			onInvulnerability: false,
-		},
-		target: "normal",
-		type: "Ghost",
-		contestType: "Cool",
-	},
+  phantomforce: {
+    num: 566,
+    accuracy: 100,
+    basePower: 90,
+    category: "Physical",
+    name: "Phantom Force",
+    pp: 10,
+    priority: 0,
+    flags: { contact: 1, charge: 1, mirror: 1, metronome: 1, nosleeptalk: 1, noassist: 1, failinstruct: 1 },
+    breaksProtect: true,
+    onTryMove(attacker, defender, move) {
+      if (attacker.removeVolatile(move.id)) {
+        return;
+      }
+	  if (["eeriefog"].includes(attacker.effectiveWeather())) {
+        this.attrLastMove("[still]");
+        this.addMove("-anim", attacker, move.name, defender);
+        return;
+      }
+      this.add("-prepare", attacker, move.name);
+      if (!this.runEvent("ChargeMove", attacker, defender, move)) {
+        return;
+      }
+      attacker.addVolatile("twoturnmove", defender);
+      return null;
+    },
+    condition: {
+      duration: 2,
+      onInvulnerability: false
+    },
+    secondary: null,
+    target: "normal",
+    type: "Ghost",
+    contestType: "Cool"
+  },
 	photongeyser: {
 		num: 722,
 		accuracy: 100,
@@ -16066,48 +16083,60 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		type: "Ghost",
 		contestType: "Cool",
 	},
-	shadowforce: {
-		num: 467,
-		accuracy: 100,
-		basePower: 120,
-		category: "Physical",
-		name: "Shadow Force",
-		pp: 5,
-		priority: 0,
-		flags: { contact: 1, charge: 1, mirror: 1, metronome: 1, nosleeptalk: 1, noassist: 1, failinstruct: 1 },
-		breaksProtect: true,
-		onTryMove(attacker, defender, move) {
-			if (attacker.removeVolatile(move.id)) {
-				return;
-			}
-			this.add('-prepare', attacker, move.name);
-			if (!this.runEvent('ChargeMove', attacker, defender, move)) {
-				return;
-			}
-			attacker.addVolatile('twoturnmove', defender);
-			return null;
-		},
-		condition: {
-			duration: 2,
-			onInvulnerability: false,
-		},
-		target: "normal",
-		type: "Ghost",
-		contestType: "Cool",
-	},
-	shadowpunch: {
-		num: 325,
-		accuracy: true,
-		basePower: 60,
-		category: "Physical",
-		name: "Shadow Punch",
-		pp: 20,
-		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, punch: 1, metronome: 1 },
-		target: "normal",
-		type: "Ghost",
-		contestType: "Clever",
-	},
+  shadowforce: {
+    num: 467,
+    accuracy: 100,
+    basePower: 120,
+    category: "Physical",
+    name: "Shadow Force",
+    pp: 5,
+    priority: 0,
+    flags: { contact: 1, charge: 1, mirror: 1, metronome: 1, nosleeptalk: 1, noassist: 1, failinstruct: 1 },
+    breaksProtect: true,
+    onTryMove(attacker, defender, move) {
+      if (attacker.removeVolatile(move.id)) {
+        return;
+      }
+	  if (["eeriefog"].includes(attacker.effectiveWeather())) {
+        this.attrLastMove("[still]");
+        this.addMove("-anim", attacker, move.name, defender);
+        return;
+      }
+      this.add("-prepare", attacker, move.name);
+      if (!this.runEvent("ChargeMove", attacker, defender, move)) {
+        return;
+      }
+      attacker.addVolatile("twoturnmove", defender);
+      return null;
+    },
+    condition: {
+      duration: 2,
+      onInvulnerability: false
+    },
+    secondary: null,
+    target: "normal",
+    type: "Ghost",
+    contestType: "Cool"
+  }, 
+  shadowpunch: {
+    num: 325,
+    accuracy: true,
+    basePower: 60,
+    category: "Physical",
+    name: "Shadow Punch",
+    pp: 20,
+    priority: 0,
+    onModifyPriority(priority, source, target, move) {
+      if (source.effectiveWeather() === 'eeriefog') {
+        return priority + 1;
+      }
+    },
+    flags: { contact: 1, protect: 1, mirror: 1, punch: 1, metronome: 1 },
+    secondary: null,
+    target: "normal",
+    type: "Ghost",
+    contestType: "Clever"
+  },
 	shadowsneak: {
 		num: 425,
 		accuracy: 100,
