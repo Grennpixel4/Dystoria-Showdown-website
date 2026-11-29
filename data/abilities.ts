@@ -6044,30 +6044,34 @@ chokesmoke: {
 		flags: {},
 	},
 
-	fearthereaper: {
-		num: 10016,
-		name: "Fear the Reaper",
-		shortDesc: "Atk/SpA are boosted by 20% per fainted Pokemon.",
-		desc: "This Pokemon's Attack and Special Attack are multiplied by 1.2x for each Pokemon that has fainted.",
-		rating: 4,
-		onAnyFaintPriority: 1,
-		onAnyFaint() {
-			this.effectState.fainted = (this.effectState.fainted || 0) + 1;
-		},
-		onModifyAtk(atk) {
-			const fainted = this.effectState.fainted || 0;
-			if (fainted > 0) {
-				return this.chainModify(1 + (0.2 * fainted));
-			}
-		},
-		onModifySpA(spa) {
-			const fainted = this.effectState.fainted || 0;
-			if (fainted > 0) {
-				return this.chainModify(1 + (0.2 * fainted));
-			}
-		},
-		flags: {},
-	},
+    fearthereaper: {
+        num: 10016,
+        name: "Fear the Reaper",
+        shortDesc: "Atk/SpA are boosted by 20% per fainted Pokemon.",
+        desc: "This Pokemon's Attack and Special Attack are multiplied by 1.2x for each Pokemon that has fainted.",
+        rating: 4,
+        onAnyFaintPriority: 1,
+        onAnyFaint() {
+            const target = this.effectState.target;
+            if (!target.hp) return;
+            this.effectState.fainted = (this.effectState.fainted || 0) + 1;
+            this.add('-ability', target, 'Fear the Reaper');
+        },
+        onModifyAtk(atk) {
+            const fainted = this.effectState.fainted || 0;
+            if (fainted > 0) {
+                return this.chainModify(1 + (0.2 * fainted));
+            }
+        },
+        onModifySpA(spa) {
+            const fainted = this.effectState.fainted || 0;
+            if (fainted > 0) {
+                return this.chainModify(1 + (0.2 * fainted));
+            }
+        },
+        flags: {},
+    },
+
 
 	plagueboost: {
 		num: 10017,
