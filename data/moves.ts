@@ -21676,14 +21676,15 @@ fangtrap: {
     pp: 10,
     priority: 0,
     flags: { protect: 1, mirror: 1, metronome: 1 },
-    volatileStatus: "partiallytrapped",
     secondary: {
       chance: 30,
       status: "brn"
     },
     target: "normal",
     onHit(target) {
+      if (target.hasType('Fire')) return;
       this.add("-message", `${target.name} is trapped between charring fangs!`);
+      target.addVolatile('partiallytrapped', source, move);
     },
     contestType: "Tough"
   },
