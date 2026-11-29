@@ -21681,7 +21681,7 @@ fangtrap: {
       status: "brn"
     },
     target: "normal",
-    onHit(target) {
+    onHit(target, source, move) {
       if (target.hasType('Fire')) return;
       this.add("-message", `${target.name} is trapped between charring fangs!`);
       target.addVolatile('partiallytrapped', source, move);
