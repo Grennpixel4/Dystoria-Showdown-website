@@ -78,4 +78,13 @@
     team: 'random',
     ruleset: ['PotD', 'Obtainable', 'Species Clause', 'HP Percentage Mod', 'Cancel Mod', 'Sleep Clause Mod', 'Illusion Level Mod', 'Terastal Clause'],
 },
+//////////////////////////////
+// dystoria doubles testing//
+////////////////////////////
+{
+    name: "[Gen 9] [ND] Dystoria Doubles OU",
+    mod: 'gen9',
+	gameType: 'doubles',
+    ruleset: ['Standard Doubles', 'NatDex Mod', 'Terastal Clause'],
+},
 ];
