@@ -92,7 +92,7 @@
 		'Metagross-Mega', 'Mewtwo', 'Miraidon', 'Necrozma-Dawn-Wings', 'Necrozma-Dusk-Mane', 'Necrozma-Ultra', 'Palkia', 'Palkia-Origin', 'Rayquaza', 'Reshiram',
 		'Shedinja', 'Solgaleo', 'Stakataka', 'Terapagos', 'Urshifu', 'Urshifu-Rapid-Strike', 'Xerneas', 'Yveltal', 'Zacian', 'Zacian-Crowned', 'Zamazenta',
 		'Zamazenta-Crowned', 'Zekrom', 'Zygarde-50%', 'Zygarde-Complete', 'Commander', 'Power Construct', 'Shadow Tag', 'Eevium Z', 'Assist', 'Coaching', 'Dark Void',
-		'Swagger', 'Shemurai', 'Skelaymore', 'Hitmonchan-Dystorian', 'Gengarite', 'Metagrossite', 'Snow Cloak', 'Sand Veil', 'Double Team', 'Acupressure',
+		'Swagger', 'Shemurai', 'Skelaymore', 'Hitmonchan-Dystorian', 'Gengarite', 'Metagrossite', 'Snow Cloak', 'Sand Veil',
     ],
         unbanlist: [
         'Raichu-Mega-X', 'Raichunite X',
