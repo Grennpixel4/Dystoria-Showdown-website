@@ -87,7 +87,7 @@
 	gameType: 'doubles',
     ruleset: ['Standard Doubles', 'NatDex Mod', 'Terastal Clause'],
 	banlist: [
-		'DUber' 'Genesect', 'Melmetal', 'Shedinja', 'Stakataka', 'Xerneas', 'Yveltal', 'Zygarde',
+		'DUber', 'Genesect', 'Melmetal', 'Shedinja', 'Stakataka', 'Xerneas', 'Yveltal', 'Zygarde',
 		'Shemurai', 'Skelaymore', 'Hitmonchan-Dystorian', 'Commander', 'Power Construct', 'Snow Cloak',
 		'Sand Veil', 'Gengarite', 'Metagrossite', 'Eevium Z', 'Assist', 'Coaching', 'Dark Void', 'Swagger', 
 		'Minimize', 'Double Team', 'Acupressure', 
