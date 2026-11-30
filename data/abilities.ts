@@ -6238,9 +6238,9 @@ gravedigger: {
     },
     flags: { breakable: 1 },
     name: "Royal Presence",
+	desc: "This Pokemon and its allies are protected from opposing priority moves.",
+	shortDesc: "Protects itself and allies from priority moves.",
     rating: 2.5,
     num: 10018,
-	desc: "This Pokemon and its allies are protected from opposing priority moves.",
-	shortDesc: "Protects itself and allies from priority moves."
   },
 };

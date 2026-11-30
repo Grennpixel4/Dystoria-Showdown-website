@@ -85411,6 +85411,7 @@ learnset: {
 			trickroom: ["9M", "8M"],
 			wonderroom: ["8M"],
 			zenheadbutt: ["9M", "8M"],
+			followme: ["9L25", "8L25"],
 		},
 	},
 	indeedeef: {
@@ -85429,7 +85430,7 @@ learnset: {
 			drainpunch: ["9M", "8M"],
 			endure: ["9M", "8M"],
 			energyball: ["9M", "8M"],
-			expandingforce: ["8T"],
+			expandingforce: ["8T", "9M"],
 			facade: ["9M", "8M"],
 			fakeout: ["9E", "8E"],
 			followme: ["9L25", "8L25"],
