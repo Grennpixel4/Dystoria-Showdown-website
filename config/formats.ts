@@ -85,7 +85,7 @@
     name: "[Gen 9] [ND] Dystoria Doubles OU",
     mod: 'gen9',
     gameType: 'doubles',
-    ruleset: ['Standard Doubles', 'NatDex Mod', 'Terastal Clause'],
+    ruleset: ['Standard Doubles', 'NatDex Mod'],
     banlist: [
         'Annihilape', 'Arceus', 'Calyrex-Ice', 'Calyrex-Shadow', 'Deoxys-Attack', 'Dialga', 'Dialga-Origin', 'Espathra', 'Eternatus', 'Genesect', 'Gengar-Mega',
 		'Giratina', 'Giratina-Origin', 'Groudon', 'Ho-Oh', 'Koraidon', 'Kyogre', 'Kyurem-White', 'Lugia', 'Lunala', 'Magearna', 'Melmetal',
