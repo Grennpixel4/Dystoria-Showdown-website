@@ -21949,7 +21949,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		name: "Qilinasus",
 		types: ["Fairy", "Flying"],
 		baseStats: { hp: 72, atk: 105, def: 81, spa: 80, spd: 90, spe: 115 },
-		abilities: { 0: "Clear Body", 1: "Wind Rider", H: "Gale Wings" },
+		abilities: { 0: "Magic Guard", 1: "Wind Rider", H: "Gale Wings" },
 		heightm: 1.9,
 		weightkg: 118.5,
 		color: "White",
