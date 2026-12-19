@@ -21512,28 +21512,22 @@ eventhorizon: {
     contestType: "Clever"
   },
 // Custom move: Dark strike with additional Steel effectiveness; slicing move.
-grimrevelation: {
-    num: 20008,
-    accuracy: true,
-    basePower: 70,
-    category: "Physical",
-    name: "Grim Revelation",
-    shortDesc: "Never misses. Uses Dark+Steel effectiveness. Boosted by Sharpness.",
-    desc: "This move does not check accuracy. It uses both Dark and Steel when calculating type effectiveness.",
-    pp: 10,
-    priority: 0,
-    flags: { contact: 1, protect: 1, mirror: 1, slicing: 1 },
-    onEffectiveness(typeMod, target, type, move) {
-      // Mirror Flying Press behavior, but only while the move is actually Dark-type.
-      // This avoids wrong matchups if another effect changes the move type.
-      if (move.type !== "Dark") return;
-      return typeMod + this.dex.getEffectiveness("Steel", type);
-    },
-    secondary: null,
-    target: "normal",
-    type: "Dark",
-    contestType: "Clever"
-  },
+	grimrevelation: {
+		num: 20008,
+		accuracy: true,
+		basePower: 50,
+		category: "Special",
+		name: "Grim Revelation",
+		pp: 10,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1, slicing: 1 },
+		multihit: 2,
+		target: "normal",
+		type: "Steel",
+		zMove: { basePower: 180 },
+		maxMove: { basePower: 140 },
+		contestType: "Clever",
+	},
 // Custom move: 3-5 hit special attack with built-in drain on each hit.
 verdantvortex: {
     num: 20009,
