@@ -13,7 +13,7 @@ Ratings and how they work:
  1: Ineffective
 	  An ability that has minimal effect or is only useful in niche situations.
 	ex. Light Metal, Suction Cups
-
+F
  2: Useful
 	  An ability that can be generally useful.
 	ex. Flame Body, Overcoat
@@ -6046,7 +6046,7 @@ chokesmoke: {
 
     fearthereaper: {
         num: 10016,
-        name: "Fear the Reaper",
+        name: "Fear The Reaper",
         shortDesc: "Atk/SpA are boosted by 20% per fainted Pokemon.",
         desc: "This Pokemon's Attack and Special Attack are multiplied by 1.2x for each Pokemon that has fainted.",
         rating: 4,
