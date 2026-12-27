@@ -6004,7 +6004,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		color: "Yellow",
 		prevo: "Nincada",
 		evoLevel: 20,
-		evos: ["Ninjinsin"],
+		evos: ["Ninjinsen"],
 		eggGroups: ["Bug"],
 	},
 	shedinja: {
@@ -6442,7 +6442,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		forme: "Dystorian",
 		baseSpecies: "Carvanha",
 		baseStats: { hp: 45, atk: 90, def: 20, spa: 65, spd: 20, spe: 65 },
-		abilities: { 0: "Moxie", 1: "Infiltrator", H: "Queen Majesty"},
+		abilities: { 0: "Moxie", 1: "Infiltrator", H: "Queenly Majesty"},
 		heightm: 0.8,
 		weightkg: 25,
 		color: "Red",
@@ -6471,7 +6471,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		forme: "Dystorian",
 		baseSpecies: "Sharpedo",
 		baseStats: { hp: 90, atk: 105, def: 50, spa: 60, spd: 50, spe: 105 },
-		abilities: { 0: "Moxie", 1: "Infiltrator", H: "Queen Majesty"},
+		abilities: { 0: "Moxie", 1: "Infiltrator", H: "Queenly Majesty"},
 		heightm: 1.8,
 		weightkg: 88.8,
 		color: "Red", 
@@ -22151,9 +22151,9 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		evoItem: "Shiny Stone",
 		eggGroups: ["Fairy", "Human-Like"],
 	},
-	ninjinsin: {
+	ninjinsen: {
 		num: 1525, 
-		name: "Ninjinsin",
+		name: "Ninjinsen",
 		types: ["Bug", "Flying"],
 		baseStats: { hp: 61, atk: 105, def: 50, spa: 75, spd: 55, spe: 160 },
 		abilities: { 0: "Speed Boost", H: "Sharpness" },

@@ -11491,7 +11491,7 @@
             }
         ]
     },
-      "nidoqueendistorian": {
+      "nidoqueendystorian": {
         "level": 81,
         "sets": [
             {
@@ -11501,7 +11501,7 @@
             }
         ]
     },
-        "nidokingdistorian": {
+        "nidokingdystorian": {
         "level": 78,
         "sets": [
             {
@@ -11511,7 +11511,7 @@
             }
         ]
     },
-        "golduckdistorian": {
+        "golduckdystorian": {
         "level": 83,
         "sets": [
             {
@@ -11536,7 +11536,7 @@
             }
         ]
     },
-        "hitmonchanystorian": {
+        "hitmonchandystorian": {
         "level": 78,
         "sets": [
             {
@@ -11645,7 +11645,7 @@
         "level": 84,
         "sets": [
             {
-                "role": "Av Pivot",
+                "role": "AV Pivot",
                 "movepool": ["Giga Drain", "uturn", "Boomburst", "Power Gem", "Overheat"],
                 "abilities": ["Harvest"]
             }
@@ -11711,7 +11711,7 @@
             }
         ]
     },
-        "hionishithammaxe": {
+        "hionishihammaxe": {
         "level": 79,
         "sets": [
             {
@@ -11756,7 +11756,7 @@
         "sets": [
             {
                 "role": "Fast Attacker",
-                "movepool": ["Tachyon Cutter", "Grim Revalation", "Knock Off", "Iron Head", "Dark Pulse", "Psycho Cut", "Leaf Blade"],
+                "movepool": ["Tachyon Cutter", "Grim Revelation", "Knock Off", "Iron Head", "Dark Pulse", "Psycho Cut", "Leaf Blade"],
                 "abilities": ["Sharpness", "Levitate", "Fear The Reaper"]
             }
         ]
@@ -11766,7 +11766,7 @@
         "sets": [
             {
                 "role": "Wallbreaker",
-                "movepool": ["Tectonic Surge", "Earth Power", "Flamethower", "Dazzling Gleam", "Sludge Bomb", "Solar Beam"],
+                "movepool": ["Tectonic Surge", "Earth Power", "Flamethrower", "Dazzling Gleam", "Sludge Bomb", "Solar Beam"],
                 "abilities": ["Drought", "Levitate"]
             }
         ]
@@ -11791,7 +11791,7 @@
             }
         ]
     },
-        "kadchoron": {
+        "kachoron": {
         "level": 84,
         "sets": [
             {
@@ -11811,7 +11811,7 @@
             }
         ]
     },
-        "skelaymorealolan": {
+        "skelaymorealola": {
         "level": 83,
         "sets": [
             {
@@ -11887,7 +11887,7 @@
             {
                 "role": "Fast Attacker",
                 "movepool": ["Knock Off", "Sucker Punch", "Flare Blitz", "Close Combat", "Poison Jab","Destiny Bond", "Shadow Sneak"],
-                "abilities": ["Defiant", "Though Claws"]
+                "abilities": ["Defiant", "Tough Claws"]
             }
         ]
     },
@@ -11926,8 +11926,8 @@
         "sets": [
             {
                 "role": "Bulky Support",
-                "movepool": ["willowisp", "Knock Off", "Poltergeist", "Stealthrock", "Destiny Bond", "Thundnerwave", "Heavy Slam"],
-                "abilities": ["Parish Body", "Sturdy", "Magic Guard"]
+                "movepool": ["willowisp", "Knock Off", "Poltergeist", "Stealthrock", "Destiny Bond", "Thunder Wave", "Heavy Slam"],
+                "abilities": ["Perish Body", "Sturdy", "Magic Guard"]
             }
         ]
     },
@@ -11946,7 +11946,7 @@
         "sets": [
             {
                 "role": "Fast Attacker",
-                "movepool": ["Twinicicles", "Earthquake", "Stone Edge", "uturn", "Poison Jab","Night Slash"],
+                "movepool": ["Twincicles", "Earthquake", "Stone Edge", "uturn", "Poison Jab","Night Slash"],
                 "abilities": ["Snow Warning"]
             }
         ]

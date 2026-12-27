@@ -6616,7 +6616,7 @@ skernel: {
 		"doublesTier": "DOU",
 		natDexTier: "OU",
 	},
-	ninjinsin: {
+	ninjinsen: {
 		tier: "PU",
 		"doublesTier": "DOU",
 		natDexTier: "OU",
