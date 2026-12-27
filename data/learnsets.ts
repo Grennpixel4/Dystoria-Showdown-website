@@ -105753,7 +105753,7 @@ ninjinsen: {
 		slash: ["9L47"],
 		swordsdance: ["9L52"],
 		xscissor: ["9L60"],
-		secretsword: ["9L68"],
+		sacredsword: ["9L68"],
 		uturn: ["9M"],
 		bugbuzz: ["9M"],
 		thief: ["9M"],
